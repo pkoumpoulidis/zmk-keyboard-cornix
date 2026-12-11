@@ -31,6 +31,8 @@ include:
       -DCONFIG_BT_CTLR_PHY_2M=n
       -DCONFIG_BT_CTLR_TX_PWR_PLUS_8=y
       -DCONFIG_ZMK_STUDIO=y
+      -DCONFIG_ZMK_BLE_PASSKEY_ENTRY=y
+      -DCONFIG_ZMK_BLE_EXPERIMENTAL_SEC=y
     snippet: studio-rpc-usb-uart
     shield: cornix_indicator
     artifact-name: cornix_left_default_nosd
